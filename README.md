@@ -87,8 +87,8 @@ The code base follows the conventions of an enterprise React Native app: feature
 ### Installation and first run
 
 ```bash
-git clone https://github.com/GoRRRuslan/boxConceptOfProof-1
-cd boxConceptOfProof-1
+git clone https://github.com/GoRRRuslan/react-native-3d-filament
+cd react-native-3d-filament
 
 # Install dependencies. The postinstall hook downloads the Filament native
 # binaries once (~90 MB archive, cached in .cache/filament) into node_modules.
@@ -429,7 +429,7 @@ Environment variables (build time): `EXPO_PUBLIC_SHOW_PERFORMANCE=1` (FPS overla
 ## 9. Project Structure
 
 ```
-boxConceptOfProof-1/
+react-native-3d-filament/
 ├── CLAUDE.md                         # project rules (adapted from the reference app)
 ├── app.config.ts                     # Expo config (dynamic; plugins incl. expo-audio)
 ├── babel.config.js · metro.config.js # aliases, worklets plugin, .glb assets
